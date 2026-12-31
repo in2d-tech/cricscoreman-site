@@ -5,6 +5,7 @@ Public static website for **IN²D Tech** (landing page and Privacy Policy includ
 ## Pages
 - `index.html` — IN²D Tech organization landing page
 - `privacy-policy.html` — General IN²D Tech Privacy Policy + Cric Score Man (`in.in2d.android.cricscoreman`) addendum
+- `terms-of-service.html` — General IN²D Tech Terms of Service + Cric Score Man addendum
 - `styles.css` — Shared responsive stylesheet
 - `favicon.svg` — Brand emblem favicon
 - `.nojekyll` — Ensures GitHub Pages serves static assets directly without Jekyll processing
@@ -18,4 +19,5 @@ Public static website for **IN²D Tech** (landing page and Privacy Policy includ
 3. Once published, your URLs will be:
    - **Homepage URL:** `https://in2d-tech.github.io/cricscoreman-site/`
    - **Privacy Policy URL:** `https://in2d-tech.github.io/cricscoreman-site/privacy-policy.html`
-   - **Authorized Domain (Google Auth Platform):** `github.io`
+   - **Terms of Service URL:** `https://in2d-tech.github.io/cricscoreman-site/terms-of-service.html`
+   - **Authorized Domain (Google Auth Platform):** `in2d-tech.github.io`
